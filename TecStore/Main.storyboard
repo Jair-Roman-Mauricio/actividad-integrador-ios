@@ -1,0 +1,1347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24765" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Z00-00-001">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Login View Controller-->
+        <scene sceneID="Z00-00-005">
+            <objects>
+                <viewController storyboardIdentifier="LoginViewController" id="Z00-00-001" customClass="LoginViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-002">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="cpu.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-006">
+                                <rect key="frame" x="146.66666666666666" y="138.66666666666666" width="100" height="98.666666666666686"/>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="100" id="Z00-00-068"/>
+                                    <constraint firstAttribute="height" constant="100" id="Z00-00-069"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="TecStore Manager" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-007">
+                                <rect key="frame" x="20" y="256" width="353" height="38.333333333333314"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="32"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Simplifica inventarios, clientes y ventas." textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-008">
+                                <rect key="frame" x="60.666666666666657" y="302.33333333333331" width="272" height="18"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                <color key="textColor" red="1" green="1" blue="1" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Correo (Usuario)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-009">
+                                <rect key="frame" x="30" y="360.33333333333331" width="333" height="48"/>
+                                <color key="backgroundColor" red="1" green="1" blue="1" alpha="0.059999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="Z00-00-06a"/>
+                                </constraints>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Contraseña" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-00a">
+                                <rect key="frame" x="30" y="422.33333333333331" width="333" height="48"/>
+                                <color key="backgroundColor" red="1" green="1" blue="1" alpha="0.059999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="Z00-00-06b"/>
+                                </constraints>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" secureTextEntry="YES"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-00b">
+                                <rect key="frame" x="30" y="490.33333333333326" width="333" height="48"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="Z00-00-06c"/>
+                                </constraints>
+                                <state key="normal" title="Ingresar"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Ingresar">
+                                    <color key="baseBackgroundColor" red="0.86274509803921573" green="0.14901960784313725" blue="0.27058823529411763" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-00c">
+                                <rect key="frame" x="135.33333333333334" y="550.33333333333337" width="122.33333333333334" height="34.333333333333371"/>
+                                <state key="normal" title="Crear cuenta"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Crear cuenta">
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <color key="baseBackgroundColor" red="1" green="1" blue="1" alpha="0.10000000000000001" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-003"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-006" firstAttribute="top" secondItem="Z00-00-003" secondAttribute="top" constant="20" id="Z00-00-06d"/>
+                            <constraint firstItem="Z00-00-006" firstAttribute="centerX" secondItem="Z00-00-002" secondAttribute="centerX" id="Z00-00-06e"/>
+                            <constraint firstItem="Z00-00-007" firstAttribute="top" secondItem="Z00-00-006" secondAttribute="bottom" constant="18" id="Z00-00-06f"/>
+                            <constraint firstItem="Z00-00-007" firstAttribute="leading" secondItem="Z00-00-003" secondAttribute="leading" constant="20" id="Z00-00-070"/>
+                            <constraint firstItem="Z00-00-007" firstAttribute="trailing" secondItem="Z00-00-003" secondAttribute="trailing" constant="-20" id="Z00-00-071"/>
+                            <constraint firstItem="Z00-00-008" firstAttribute="top" secondItem="Z00-00-007" secondAttribute="bottom" constant="8" id="Z00-00-072"/>
+                            <constraint firstItem="Z00-00-008" firstAttribute="centerX" secondItem="Z00-00-002" secondAttribute="centerX" id="Z00-00-073"/>
+                            <constraint firstItem="Z00-00-009" firstAttribute="top" secondItem="Z00-00-008" secondAttribute="bottom" constant="40" id="Z00-00-074"/>
+                            <constraint firstItem="Z00-00-009" firstAttribute="leading" secondItem="Z00-00-003" secondAttribute="leading" constant="30" id="Z00-00-075"/>
+                            <constraint firstItem="Z00-00-009" firstAttribute="trailing" secondItem="Z00-00-003" secondAttribute="trailing" constant="-30" id="Z00-00-076"/>
+                            <constraint firstItem="Z00-00-00a" firstAttribute="top" secondItem="Z00-00-009" secondAttribute="bottom" constant="14" id="Z00-00-077"/>
+                            <constraint firstItem="Z00-00-00a" firstAttribute="leading" secondItem="Z00-00-009" secondAttribute="leading" id="Z00-00-078"/>
+                            <constraint firstItem="Z00-00-00a" firstAttribute="trailing" secondItem="Z00-00-009" secondAttribute="trailing" id="Z00-00-079"/>
+                            <constraint firstItem="Z00-00-00b" firstAttribute="top" secondItem="Z00-00-00a" secondAttribute="bottom" constant="20" id="Z00-00-07a"/>
+                            <constraint firstItem="Z00-00-00b" firstAttribute="leading" secondItem="Z00-00-009" secondAttribute="leading" id="Z00-00-07b"/>
+                            <constraint firstItem="Z00-00-00b" firstAttribute="trailing" secondItem="Z00-00-009" secondAttribute="trailing" id="Z00-00-07c"/>
+                            <constraint firstItem="Z00-00-00c" firstAttribute="top" secondItem="Z00-00-00b" secondAttribute="bottom" constant="12" id="Z00-00-07d"/>
+                            <constraint firstItem="Z00-00-00c" firstAttribute="centerX" secondItem="Z00-00-002" secondAttribute="centerX" id="Z00-00-07e"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="appSubtitleLabel" destination="Z00-00-008" id="Z00-00-081"/>
+                        <outlet property="appTitleLabel" destination="Z00-00-007" id="Z00-00-080"/>
+                        <outlet property="emailTextField" destination="Z00-00-009" id="Z00-00-082"/>
+                        <outlet property="loginButton" destination="Z00-00-00b" id="Z00-00-084"/>
+                        <outlet property="logoImageView" destination="Z00-00-006" id="Z00-00-07f"/>
+                        <outlet property="passwordTextField" destination="Z00-00-00a" id="Z00-00-083"/>
+                        <outlet property="registerButton" destination="Z00-00-00c" id="Z00-00-085"/>
+                        <segue destination="Z00-00-018" kind="show" identifier="LoginToMenu" id="Z00-00-401"/>
+                        <segue destination="Z00-00-00d" kind="show" identifier="LoginToRegistroUsuario" id="Z00-00-402"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-004" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-60" y="100"/>
+        </scene>
+        <!--Registro Usuario View Controller-->
+        <scene sceneID="Z00-00-011">
+            <objects>
+                <viewController storyboardIdentifier="RegistroUsuarioViewController" id="Z00-00-00d" customClass="RegistroUsuarioViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-00e">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="793"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Registrarse" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-012">
+                                <rect key="frame" x="20" y="79" width="353" height="33.666666666666657"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="28"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Nombre Completo" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-013">
+                                <rect key="frame" x="30" y="162.66666666666666" width="333" height="48"/>
+                                <color key="backgroundColor" red="1" green="1" blue="1" alpha="0.059999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="Z00-00-086"/>
+                                </constraints>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Correo Electrónico" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-014">
+                                <rect key="frame" x="30" y="224.66666666666666" width="333" height="47.999999999999972"/>
+                                <color key="backgroundColor" red="1" green="1" blue="1" alpha="0.059999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="Z00-00-087"/>
+                                </constraints>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Contraseña" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-015">
+                                <rect key="frame" x="30" y="286.66666666666669" width="333" height="48"/>
+                                <color key="backgroundColor" red="1" green="1" blue="1" alpha="0.059999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="Z00-00-088"/>
+                                </constraints>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" secureTextEntry="YES"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-016">
+                                <rect key="frame" x="30" y="362.66666666666669" width="333" height="48"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="Z00-00-089"/>
+                                </constraints>
+                                <state key="normal" title="Registrar e ingresar"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Registrar e ingresar">
+                                    <color key="baseBackgroundColor" red="0.86274509803921573" green="0.14901960784313725" blue="0.27058823529411763" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-017">
+                                <rect key="frame" x="129.33333333333337" y="422.66666666666669" width="134.66666666666663" height="34.333333333333314"/>
+                                <state key="normal" title="Volver al Login"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Volver al Login">
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <color key="baseBackgroundColor" red="1" green="1" blue="1" alpha="0.10000000000000001" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-00f"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-012" firstAttribute="top" secondItem="Z00-00-00f" secondAttribute="top" constant="20" id="Z00-00-08a"/>
+                            <constraint firstItem="Z00-00-012" firstAttribute="leading" secondItem="Z00-00-00f" secondAttribute="leading" constant="20" id="Z00-00-08b"/>
+                            <constraint firstItem="Z00-00-012" firstAttribute="trailing" secondItem="Z00-00-00f" secondAttribute="trailing" constant="-20" id="Z00-00-08c"/>
+                            <constraint firstItem="Z00-00-013" firstAttribute="top" secondItem="Z00-00-012" secondAttribute="bottom" constant="50" id="Z00-00-08d"/>
+                            <constraint firstItem="Z00-00-013" firstAttribute="leading" secondItem="Z00-00-00f" secondAttribute="leading" constant="30" id="Z00-00-08e"/>
+                            <constraint firstItem="Z00-00-013" firstAttribute="trailing" secondItem="Z00-00-00f" secondAttribute="trailing" constant="-30" id="Z00-00-08f"/>
+                            <constraint firstItem="Z00-00-014" firstAttribute="top" secondItem="Z00-00-013" secondAttribute="bottom" constant="14" id="Z00-00-090"/>
+                            <constraint firstItem="Z00-00-014" firstAttribute="leading" secondItem="Z00-00-013" secondAttribute="leading" id="Z00-00-091"/>
+                            <constraint firstItem="Z00-00-014" firstAttribute="trailing" secondItem="Z00-00-013" secondAttribute="trailing" id="Z00-00-092"/>
+                            <constraint firstItem="Z00-00-015" firstAttribute="top" secondItem="Z00-00-014" secondAttribute="bottom" constant="14" id="Z00-00-093"/>
+                            <constraint firstItem="Z00-00-015" firstAttribute="leading" secondItem="Z00-00-013" secondAttribute="leading" id="Z00-00-094"/>
+                            <constraint firstItem="Z00-00-015" firstAttribute="trailing" secondItem="Z00-00-013" secondAttribute="trailing" id="Z00-00-095"/>
+                            <constraint firstItem="Z00-00-016" firstAttribute="top" secondItem="Z00-00-015" secondAttribute="bottom" constant="28" id="Z00-00-096"/>
+                            <constraint firstItem="Z00-00-016" firstAttribute="leading" secondItem="Z00-00-013" secondAttribute="leading" id="Z00-00-097"/>
+                            <constraint firstItem="Z00-00-016" firstAttribute="trailing" secondItem="Z00-00-013" secondAttribute="trailing" id="Z00-00-098"/>
+                            <constraint firstItem="Z00-00-017" firstAttribute="top" secondItem="Z00-00-016" secondAttribute="bottom" constant="12" id="Z00-00-099"/>
+                            <constraint firstItem="Z00-00-017" firstAttribute="centerX" secondItem="Z00-00-00e" secondAttribute="centerX" id="Z00-00-09a"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="emailTextField" destination="Z00-00-014" id="Z00-00-09c"/>
+                        <outlet property="loginButton" destination="Z00-00-017" id="Z00-00-09f"/>
+                        <outlet property="nameTextField" destination="Z00-00-013" id="Z00-00-09b"/>
+                        <outlet property="passwordTextField" destination="Z00-00-015" id="Z00-00-09d"/>
+                        <outlet property="registerButton" destination="Z00-00-016" id="Z00-00-09e"/>
+                        <outlet property="titleLabel" destination="Z00-00-012" id="Z00-00-200"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-010" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="600" y="100"/>
+        </scene>
+        <!--Menu Principal View Controller-->
+        <scene sceneID="Z00-00-01c">
+            <objects>
+                <viewController storyboardIdentifier="MenuPrincipalViewController" id="Z00-00-018" customClass="MenuPrincipalViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-019">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="793"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="TecStore Manager" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-01d">
+                                <rect key="frame" x="18" y="70" width="280" height="32"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="26"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hola, Usuario" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-01e">
+                                <rect key="frame" x="18" y="106" width="280" height="18.666666666666671"/>
+                                <fontDescription key="fontDescription" pointSize="16"/>
+                                <color key="textColor" red="1" green="1" blue="1" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="cpu.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-01f">
+                                <rect key="frame" x="331" y="70.666666666666671" width="44" height="42.666666666666671"/>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="44" id="Z00-00-0a0"/>
+                                    <constraint firstAttribute="height" constant="44" id="Z00-00-0a1"/>
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-020">
+                                <rect key="frame" x="18" y="134.66666666666666" width="126" height="34.333333333333343"/>
+                                <state key="normal" title="Cerrar sesión"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Cerrar sesión">
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <color key="baseBackgroundColor" red="1" green="1" blue="1" alpha="0.050000000000000003" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Resumen del Negocio" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-021">
+                                <rect key="frame" x="18" y="193" width="357" height="22"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="18"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Productos:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-022">
+                                <rect key="frame" x="20" y="233" width="72" height="17.333333333333343"/>
+                                <fontDescription key="fontDescription" pointSize="15"/>
+                                <color key="textColor" red="1" green="1" blue="1" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-023">
+                                <rect key="frame" x="102" y="232" width="10.666666666666671" height="19.333333333333343"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Clientes:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-024">
+                                <rect key="frame" x="200" y="233" width="58.666666666666686" height="17.333333333333343"/>
+                                <fontDescription key="fontDescription" pointSize="15"/>
+                                <color key="textColor" red="1" green="1" blue="1" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-025">
+                                <rect key="frame" x="268.66666666666669" y="232" width="10.666666666666686" height="19.333333333333343"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ventas:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-026">
+                                <rect key="frame" x="20.000000000000004" y="259.33333333333331" width="50.333333333333343" height="17.333333333333314"/>
+                                <fontDescription key="fontDescription" pointSize="15"/>
+                                <color key="textColor" red="1" green="1" blue="1" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-027">
+                                <rect key="frame" x="80.333333333333329" y="258.33333333333331" width="10.666666666666671" height="19.333333333333314"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ingresos:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-028">
+                                <rect key="frame" x="200" y="259.33333333333331" width="62" height="17.333333333333314"/>
+                                <fontDescription key="fontDescription" pointSize="15"/>
+                                <color key="textColor" red="1" green="1" blue="1" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="S/ 0.00" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-029">
+                                <rect key="frame" x="262" y="259" width="52" height="18"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                <color key="textColor" red="0.14901960784313725" green="0.67843137254901964" blue="0.36862745098039218" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Módulos de Gestión" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-02a">
+                                <rect key="frame" x="18" y="305.66666666666669" width="357" height="22"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="18"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-02b">
+                                <rect key="frame" x="18" y="339.66666666666669" width="168" height="54"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="Z00-00-0a2"/>
+                                </constraints>
+                                <state key="normal" title="Productos"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Productos">
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <color key="baseBackgroundColor" red="1" green="1" blue="1" alpha="0.050000000000000003" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-02c">
+                                <rect key="frame" x="207" y="339.66666666666669" width="168" height="54"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="Z00-00-0a3"/>
+                                </constraints>
+                                <state key="normal" title="Clientes"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Clientes">
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <color key="baseBackgroundColor" red="1" green="1" blue="1" alpha="0.050000000000000003" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-02d">
+                                <rect key="frame" x="18" y="405.66666666666669" width="168" height="54"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="Z00-00-0a4"/>
+                                </constraints>
+                                <state key="normal" title="Ventas"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Ventas">
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <color key="baseBackgroundColor" red="1" green="1" blue="1" alpha="0.050000000000000003" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-02e">
+                                <rect key="frame" x="207" y="405.66666666666669" width="168" height="54"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="Z00-00-0a5"/>
+                                </constraints>
+                                <state key="normal" title="Búsquedas"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Búsquedas">
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <color key="baseBackgroundColor" red="1" green="1" blue="1" alpha="0.050000000000000003" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-02f">
+                                <rect key="frame" x="18" y="471.66666666666669" width="168" height="54.000000000000057"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="Z00-00-0a6"/>
+                                </constraints>
+                                <state key="normal" title="Mapa"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Mapa">
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <color key="baseBackgroundColor" red="1" green="1" blue="1" alpha="0.050000000000000003" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-030">
+                                <rect key="frame" x="207" y="471.66666666666669" width="168" height="54.000000000000057"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="Z00-00-0a7"/>
+                                </constraints>
+                                <state key="normal" title="Reportes"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Reportes">
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <color key="baseBackgroundColor" red="1" green="1" blue="1" alpha="0.050000000000000003" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-031">
+                                <rect key="frame" x="18" y="537.66666666666663" width="168" height="54"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="Z00-00-0a8"/>
+                                </constraints>
+                                <state key="normal" title="Ajustes"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Ajustes">
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <color key="baseBackgroundColor" red="1" green="1" blue="1" alpha="0.050000000000000003" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-032">
+                                <rect key="frame" x="207" y="537.66666666666663" width="168" height="54"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="Z00-00-0a9"/>
+                                </constraints>
+                                <state key="normal" title="Acerca de"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Acerca de">
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <color key="baseBackgroundColor" red="1" green="1" blue="1" alpha="0.050000000000000003" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-01a"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-01d" firstAttribute="top" secondItem="Z00-00-01a" secondAttribute="top" constant="11" id="Z00-00-0aa"/>
+                            <constraint firstItem="Z00-00-01d" firstAttribute="leading" secondItem="Z00-00-01a" secondAttribute="leading" constant="18" id="Z00-00-0ab"/>
+                            <constraint firstItem="Z00-00-01f" firstAttribute="top" secondItem="Z00-00-01a" secondAttribute="top" constant="11" id="Z00-00-0ac"/>
+                            <constraint firstItem="Z00-00-01a" firstAttribute="trailing" secondItem="Z00-00-01f" secondAttribute="trailing" constant="18" id="Z00-00-0ad"/>
+                            <constraint firstItem="Z00-00-01f" firstAttribute="leading" secondItem="Z00-00-01d" secondAttribute="trailing" constant="33" id="Z00-00-0ae"/>
+                            <constraint firstItem="Z00-00-01e" firstAttribute="top" secondItem="Z00-00-01d" secondAttribute="bottom" constant="4" id="Z00-00-0af"/>
+                            <constraint firstItem="Z00-00-01e" firstAttribute="leading" secondItem="Z00-00-01d" secondAttribute="leading" id="Z00-00-0b0"/>
+                            <constraint firstItem="Z00-00-01e" firstAttribute="trailing" secondItem="Z00-00-01d" secondAttribute="trailing" id="Z00-00-0b1"/>
+                            <constraint firstItem="Z00-00-020" firstAttribute="top" secondItem="Z00-00-01e" secondAttribute="bottom" constant="10" id="Z00-00-0b2"/>
+                            <constraint firstItem="Z00-00-020" firstAttribute="leading" secondItem="Z00-00-01d" secondAttribute="leading" id="Z00-00-0b3"/>
+                            <constraint firstItem="Z00-00-021" firstAttribute="top" secondItem="Z00-00-020" secondAttribute="bottom" constant="24" id="Z00-00-0b4"/>
+                            <constraint firstItem="Z00-00-021" firstAttribute="leading" secondItem="Z00-00-01d" secondAttribute="leading" id="Z00-00-0b5"/>
+                            <constraint firstItem="Z00-00-01a" firstAttribute="trailing" secondItem="Z00-00-021" secondAttribute="trailing" constant="18" id="Z00-00-0b6"/>
+                            <constraint firstItem="Z00-00-022" firstAttribute="top" secondItem="Z00-00-021" secondAttribute="bottom" constant="18" id="Z00-00-0b7"/>
+                            <constraint firstItem="Z00-00-022" firstAttribute="leading" secondItem="Z00-00-019" secondAttribute="leading" constant="20" id="Z00-00-0b8"/>
+                            <constraint firstItem="Z00-00-023" firstAttribute="centerY" secondItem="Z00-00-022" secondAttribute="centerY" id="Z00-00-0b9"/>
+                            <constraint firstItem="Z00-00-023" firstAttribute="leading" secondItem="Z00-00-022" secondAttribute="trailing" constant="10" id="Z00-00-0ba"/>
+                            <constraint firstItem="Z00-00-024" firstAttribute="centerY" secondItem="Z00-00-022" secondAttribute="centerY" id="Z00-00-0bb"/>
+                            <constraint firstItem="Z00-00-024" firstAttribute="leading" secondItem="Z00-00-019" secondAttribute="leading" constant="200" id="Z00-00-0bc"/>
+                            <constraint firstItem="Z00-00-025" firstAttribute="centerY" secondItem="Z00-00-022" secondAttribute="centerY" id="Z00-00-0bd"/>
+                            <constraint firstItem="Z00-00-025" firstAttribute="leading" secondItem="Z00-00-024" secondAttribute="trailing" constant="10" id="Z00-00-0be"/>
+                            <constraint firstItem="Z00-00-026" firstAttribute="top" secondItem="Z00-00-022" secondAttribute="bottom" constant="9" id="Z00-00-0bf"/>
+                            <constraint firstItem="Z00-00-026" firstAttribute="leading" secondItem="Z00-00-022" secondAttribute="leading" id="Z00-00-0c0"/>
+                            <constraint firstItem="Z00-00-027" firstAttribute="centerY" secondItem="Z00-00-026" secondAttribute="centerY" id="Z00-00-0c1"/>
+                            <constraint firstItem="Z00-00-027" firstAttribute="leading" secondItem="Z00-00-026" secondAttribute="trailing" constant="10" id="Z00-00-0c2"/>
+                            <constraint firstItem="Z00-00-028" firstAttribute="centerY" secondItem="Z00-00-026" secondAttribute="centerY" id="Z00-00-0c3"/>
+                            <constraint firstItem="Z00-00-028" firstAttribute="leading" secondItem="Z00-00-024" secondAttribute="leading" id="Z00-00-0c4"/>
+                            <constraint firstItem="Z00-00-029" firstAttribute="centerY" secondItem="Z00-00-026" secondAttribute="centerY" id="Z00-00-0c5"/>
+                            <constraint firstItem="Z00-00-029" firstAttribute="leading" secondItem="Z00-00-028" secondAttribute="trailing" id="Z00-00-0c6"/>
+                            <constraint firstItem="Z00-00-02a" firstAttribute="top" secondItem="Z00-00-026" secondAttribute="bottom" constant="29" id="Z00-00-0c7"/>
+                            <constraint firstItem="Z00-00-02a" firstAttribute="leading" secondItem="Z00-00-01d" secondAttribute="leading" id="Z00-00-0c8"/>
+                            <constraint firstItem="Z00-00-01a" firstAttribute="trailing" secondItem="Z00-00-02a" secondAttribute="trailing" constant="18" id="Z00-00-0c9"/>
+                            <constraint firstItem="Z00-00-02b" firstAttribute="top" secondItem="Z00-00-02a" secondAttribute="bottom" constant="12" id="Z00-00-0ca"/>
+                            <constraint firstItem="Z00-00-02b" firstAttribute="leading" secondItem="Z00-00-01d" secondAttribute="leading" id="Z00-00-0cb"/>
+                            <constraint firstItem="Z00-00-02b" firstAttribute="width" constant="168" id="Z00-00-0cc"/>
+                            <constraint firstItem="Z00-00-02c" firstAttribute="centerY" secondItem="Z00-00-02b" secondAttribute="centerY" id="Z00-00-0cd"/>
+                            <constraint firstItem="Z00-00-01a" firstAttribute="trailing" secondItem="Z00-00-02c" secondAttribute="trailing" constant="18" id="Z00-00-0ce"/>
+                            <constraint firstItem="Z00-00-02c" firstAttribute="width" secondItem="Z00-00-02b" secondAttribute="width" id="Z00-00-0cf"/>
+                            <constraint firstItem="Z00-00-02d" firstAttribute="top" secondItem="Z00-00-02b" secondAttribute="bottom" constant="12" id="Z00-00-0d0"/>
+                            <constraint firstItem="Z00-00-02d" firstAttribute="leading" secondItem="Z00-00-01d" secondAttribute="leading" id="Z00-00-0d1"/>
+                            <constraint firstItem="Z00-00-02d" firstAttribute="width" secondItem="Z00-00-02b" secondAttribute="width" id="Z00-00-0d2"/>
+                            <constraint firstItem="Z00-00-02e" firstAttribute="centerY" secondItem="Z00-00-02d" secondAttribute="centerY" id="Z00-00-0d3"/>
+                            <constraint firstItem="Z00-00-02e" firstAttribute="trailing" secondItem="Z00-00-02c" secondAttribute="trailing" id="Z00-00-0d4"/>
+                            <constraint firstItem="Z00-00-02e" firstAttribute="width" secondItem="Z00-00-02b" secondAttribute="width" id="Z00-00-0d5"/>
+                            <constraint firstItem="Z00-00-02f" firstAttribute="top" secondItem="Z00-00-02d" secondAttribute="bottom" constant="12" id="Z00-00-0d6"/>
+                            <constraint firstItem="Z00-00-02f" firstAttribute="leading" secondItem="Z00-00-01d" secondAttribute="leading" id="Z00-00-0d7"/>
+                            <constraint firstItem="Z00-00-02f" firstAttribute="width" secondItem="Z00-00-02b" secondAttribute="width" id="Z00-00-0d8"/>
+                            <constraint firstItem="Z00-00-030" firstAttribute="centerY" secondItem="Z00-00-02f" secondAttribute="centerY" id="Z00-00-0d9"/>
+                            <constraint firstItem="Z00-00-030" firstAttribute="trailing" secondItem="Z00-00-02c" secondAttribute="trailing" id="Z00-00-0da"/>
+                            <constraint firstItem="Z00-00-030" firstAttribute="width" secondItem="Z00-00-02b" secondAttribute="width" id="Z00-00-0db"/>
+                            <constraint firstItem="Z00-00-031" firstAttribute="top" secondItem="Z00-00-02f" secondAttribute="bottom" constant="12" id="Z00-00-0dc"/>
+                            <constraint firstItem="Z00-00-031" firstAttribute="leading" secondItem="Z00-00-01d" secondAttribute="leading" id="Z00-00-0dd"/>
+                            <constraint firstItem="Z00-00-031" firstAttribute="width" secondItem="Z00-00-02b" secondAttribute="width" id="Z00-00-0de"/>
+                            <constraint firstItem="Z00-00-032" firstAttribute="centerY" secondItem="Z00-00-031" secondAttribute="centerY" id="Z00-00-0df"/>
+                            <constraint firstItem="Z00-00-032" firstAttribute="trailing" secondItem="Z00-00-02c" secondAttribute="trailing" id="Z00-00-0e0"/>
+                            <constraint firstItem="Z00-00-032" firstAttribute="width" secondItem="Z00-00-02b" secondAttribute="width" id="Z00-00-0e1"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="aboutButton" destination="Z00-00-032" id="Z00-00-0f1"/>
+                        <outlet property="cliMetricValueLabel" destination="Z00-00-025" id="Z00-00-0e7"/>
+                        <outlet property="customersButton" destination="Z00-00-02c" id="Z00-00-0eb"/>
+                        <outlet property="earningsMetricValueLabel" destination="Z00-00-029" id="Z00-00-0e9"/>
+                        <outlet property="headerImageView" destination="Z00-00-01f" id="Z00-00-0e4"/>
+                        <outlet property="logoutButton" destination="Z00-00-020" id="Z00-00-0e5"/>
+                        <outlet property="mapButton" destination="Z00-00-02f" id="Z00-00-0ee"/>
+                        <outlet property="prodMetricValueLabel" destination="Z00-00-023" id="Z00-00-0e6"/>
+                        <outlet property="productsButton" destination="Z00-00-02b" id="Z00-00-0ea"/>
+                        <outlet property="reportsButton" destination="Z00-00-030" id="Z00-00-0ef"/>
+                        <outlet property="salesButton" destination="Z00-00-02d" id="Z00-00-0ec"/>
+                        <outlet property="salesMetricValueLabel" destination="Z00-00-027" id="Z00-00-0e8"/>
+                        <outlet property="searchButton" destination="Z00-00-02e" id="Z00-00-0ed"/>
+                        <outlet property="settingsButton" destination="Z00-00-031" id="Z00-00-0f0"/>
+                        <outlet property="subWelcomeLabel" destination="Z00-00-01e" id="Z00-00-0e3"/>
+                        <outlet property="welcomeLabel" destination="Z00-00-01d" id="Z00-00-0e2"/>
+                        <segue destination="Z00-00-033" kind="show" identifier="MenuToListaProductos" id="Z00-00-403"/>
+                        <segue destination="Z00-00-04b" kind="show" identifier="MenuToListaClientes" id="Z00-00-404"/>
+                        <segue destination="Z00-00-061" kind="show" identifier="MenuToBusquedas" id="Z00-00-405"/>
+                        <segue destination="Z00-00-312" kind="push" identifier="MenuToRegistroVenta" id="Z00-00-406"/>
+                        <segue destination="Z00-00-322" kind="show" identifier="MenuToListaVentas" id="Z00-00-407"/>
+                        <segue destination="Z00-00-332" kind="show" identifier="MenuToMapa" id="Z00-00-408"/>
+                        <segue destination="Z00-00-342" kind="show" identifier="MenuToReportes" id="Z00-00-409"/>
+                        <segue destination="Z00-00-352" kind="show" identifier="MenuToConfiguracion" id="Z00-00-410"/>
+                        <segue destination="Z00-00-362" kind="show" identifier="MenuToAcercaDe" id="Z00-00-411"/>
+                        <segue destination="Z00-00-03c" kind="show" identifier="MenuToFormularioProducto" id="Z00-00-417"/>
+                        <segue destination="Z00-00-053" kind="show" identifier="MenuToFormularioCliente" id="Z00-00-418"/>
+                        <segue destination="Z00-00-502" kind="show" identifier="MenuToListaCompras" id="Z00-00-419"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-01b" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1256" y="100"/>
+        </scene>
+        <!--Lista Productos View Controller-->
+        <scene sceneID="Z00-00-037">
+            <objects>
+                <viewController storyboardIdentifier="ListaProductosViewController" id="Z00-00-033" customClass="ListaProductosViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-034">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Buscar producto por nombre..." textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-038">
+                                <rect key="frame" x="16" y="71" width="361" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="Z00-00-0f2"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-039">
+                                <rect key="frame" x="16" y="125" width="190" height="38"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="38" id="Z00-00-0f3"/>
+                                </constraints>
+                                <state key="normal" title="Stock: Todos ▼"/>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-03a">
+                                <rect key="frame" x="216" y="125" width="161" height="38"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="161" id="Z00-00-0f4"/>
+                                    <constraint firstAttribute="height" constant="38" id="Z00-00-0f5"/>
+                                </constraints>
+                                <state key="normal" title="Categoría: Todas ▼"/>
+                            </button>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-03b">
+                                <rect key="frame" x="0.0" y="175" width="393" height="608"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-035"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-038" firstAttribute="top" secondItem="Z00-00-035" secondAttribute="top" constant="12" id="Z00-00-0f6"/>
+                            <constraint firstItem="Z00-00-035" firstAttribute="trailing" secondItem="Z00-00-038" secondAttribute="trailing" constant="16" id="Z00-00-0f7"/>
+                            <constraint firstItem="Z00-00-038" firstAttribute="leading" secondItem="Z00-00-035" secondAttribute="leading" constant="16" id="Z00-00-0f8"/>
+                            <constraint firstItem="Z00-00-039" firstAttribute="top" secondItem="Z00-00-038" secondAttribute="bottom" constant="10" id="Z00-00-0f9"/>
+                            <constraint firstItem="Z00-00-039" firstAttribute="leading" secondItem="Z00-00-038" secondAttribute="leading" id="Z00-00-0fa"/>
+                            <constraint firstItem="Z00-00-03a" firstAttribute="centerY" secondItem="Z00-00-039" secondAttribute="centerY" id="Z00-00-0fb"/>
+                            <constraint firstItem="Z00-00-03a" firstAttribute="trailing" secondItem="Z00-00-038" secondAttribute="trailing" id="Z00-00-0fc"/>
+                            <constraint firstItem="Z00-00-03a" firstAttribute="leading" secondItem="Z00-00-039" secondAttribute="trailing" constant="10" id="Z00-00-0fd"/>
+                            <constraint firstItem="Z00-00-03b" firstAttribute="top" secondItem="Z00-00-039" secondAttribute="bottom" constant="12" id="Z00-00-0fe"/>
+                            <constraint firstItem="Z00-00-03b" firstAttribute="leading" secondItem="Z00-00-035" secondAttribute="leading" id="Z00-00-0ff"/>
+                            <constraint firstItem="Z00-00-035" firstAttribute="trailing" secondItem="Z00-00-03b" secondAttribute="trailing" id="Z00-00-100"/>
+                            <constraint firstItem="Z00-00-035" firstAttribute="bottom" secondItem="Z00-00-03b" secondAttribute="bottom" id="Z00-00-101"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="categoryFilterButton" destination="Z00-00-03a" id="Z00-00-104"/>
+                        <outlet property="searchField" destination="Z00-00-038" id="Z00-00-102"/>
+                        <outlet property="stockFilterButton" destination="Z00-00-039" id="Z00-00-103"/>
+                        <outlet property="tableView" destination="Z00-00-03b" id="Z00-00-105"/>
+                        <segue destination="Z00-00-03c" kind="presentation" identifier="ListaProductosToFormularioProducto" id="Z00-00-412"/>
+                        <segue destination="Z00-00-302" kind="show" identifier="ListaProductosToDetalleProducto" id="Z00-00-413"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-036" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-103" y="1100"/>
+        </scene>
+        <!--Formulario Producto View Controller-->
+        <scene sceneID="Z00-00-040">
+            <objects>
+                <viewController storyboardIdentifier="FormularioProductoViewController" id="Z00-00-03c" customClass="FormularioProductoViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-03d">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Código del Producto" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-041">
+                                <rect key="frame" x="18" y="79" width="357" height="46"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="46" id="Z00-00-106"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Nombre" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-042">
+                                <rect key="frame" x="18" y="137" width="357" height="46"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="46" id="Z00-00-107"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Categoría del Producto" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-043">
+                                <rect key="frame" x="20" y="201" width="353" height="17"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-044">
+                                <rect key="frame" x="18" y="226" width="357" height="46"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="46" id="Z00-00-108"/>
+                                </constraints>
+                                <state key="normal" title="Categoría: Seleccionar ▼"/>
+                            </button>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Precio" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-045">
+                                <rect key="frame" x="18" y="280" width="357" height="46"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="46" id="Z00-00-109"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Stock" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-046">
+                                <rect key="frame" x="18" y="338" width="357" height="46"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="46" id="Z00-00-10a"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Descripción" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-047">
+                                <rect key="frame" x="18" y="396" width="357" height="46"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="46" id="Z00-00-10b"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Estado del Producto" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-048">
+                                <rect key="frame" x="20" y="460" width="139.33333333333334" height="17"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-049">
+                                <rect key="frame" x="312" y="454.66666666666669" width="63" height="28"/>
+                            </switch>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-04a">
+                                <rect key="frame" x="18" y="516" width="357" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="Z00-00-10c"/>
+                                </constraints>
+                                <state key="normal" title="Guardar Producto"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Guardar Producto"/>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-03e"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-041" firstAttribute="top" secondItem="Z00-00-03e" secondAttribute="top" constant="20" id="Z00-00-10d"/>
+                            <constraint firstItem="Z00-00-03e" firstAttribute="trailing" secondItem="Z00-00-041" secondAttribute="trailing" constant="18" id="Z00-00-10e"/>
+                            <constraint firstItem="Z00-00-041" firstAttribute="leading" secondItem="Z00-00-03e" secondAttribute="leading" constant="18" id="Z00-00-10f"/>
+                            <constraint firstItem="Z00-00-042" firstAttribute="top" secondItem="Z00-00-041" secondAttribute="bottom" constant="12" id="Z00-00-110"/>
+                            <constraint firstItem="Z00-00-042" firstAttribute="leading" secondItem="Z00-00-041" secondAttribute="leading" id="Z00-00-111"/>
+                            <constraint firstItem="Z00-00-042" firstAttribute="trailing" secondItem="Z00-00-041" secondAttribute="trailing" id="Z00-00-112"/>
+                            <constraint firstItem="Z00-00-043" firstAttribute="top" secondItem="Z00-00-042" secondAttribute="bottom" constant="18" id="Z00-00-113"/>
+                            <constraint firstItem="Z00-00-043" firstAttribute="leading" secondItem="Z00-00-03e" secondAttribute="leading" constant="20" id="Z00-00-114"/>
+                            <constraint firstItem="Z00-00-03e" firstAttribute="trailing" secondItem="Z00-00-043" secondAttribute="trailing" constant="20" id="Z00-00-115"/>
+                            <constraint firstItem="Z00-00-044" firstAttribute="top" secondItem="Z00-00-043" secondAttribute="bottom" constant="8" id="Z00-00-116"/>
+                            <constraint firstItem="Z00-00-044" firstAttribute="leading" secondItem="Z00-00-041" secondAttribute="leading" id="Z00-00-117"/>
+                            <constraint firstItem="Z00-00-044" firstAttribute="trailing" secondItem="Z00-00-041" secondAttribute="trailing" id="Z00-00-118"/>
+                            <constraint firstItem="Z00-00-045" firstAttribute="top" secondItem="Z00-00-044" secondAttribute="bottom" constant="8" id="Z00-00-119"/>
+                            <constraint firstItem="Z00-00-045" firstAttribute="leading" secondItem="Z00-00-041" secondAttribute="leading" id="Z00-00-11a"/>
+                            <constraint firstItem="Z00-00-045" firstAttribute="trailing" secondItem="Z00-00-041" secondAttribute="trailing" id="Z00-00-11b"/>
+                            <constraint firstItem="Z00-00-046" firstAttribute="top" secondItem="Z00-00-045" secondAttribute="bottom" constant="12" id="Z00-00-11c"/>
+                            <constraint firstItem="Z00-00-046" firstAttribute="leading" secondItem="Z00-00-041" secondAttribute="leading" id="Z00-00-11d"/>
+                            <constraint firstItem="Z00-00-046" firstAttribute="trailing" secondItem="Z00-00-041" secondAttribute="trailing" id="Z00-00-11e"/>
+                            <constraint firstItem="Z00-00-047" firstAttribute="top" secondItem="Z00-00-046" secondAttribute="bottom" constant="12" id="Z00-00-11f"/>
+                            <constraint firstItem="Z00-00-047" firstAttribute="leading" secondItem="Z00-00-041" secondAttribute="leading" id="Z00-00-120"/>
+                            <constraint firstItem="Z00-00-047" firstAttribute="trailing" secondItem="Z00-00-041" secondAttribute="trailing" id="Z00-00-121"/>
+                            <constraint firstItem="Z00-00-048" firstAttribute="top" secondItem="Z00-00-047" secondAttribute="bottom" constant="18" id="Z00-00-122"/>
+                            <constraint firstItem="Z00-00-048" firstAttribute="leading" secondItem="Z00-00-03e" secondAttribute="leading" constant="20" id="Z00-00-123"/>
+                            <constraint firstItem="Z00-00-049" firstAttribute="centerY" secondItem="Z00-00-048" secondAttribute="centerY" id="Z00-00-124"/>
+                            <constraint firstItem="Z00-00-03e" firstAttribute="trailing" secondItem="Z00-00-049" secondAttribute="trailing" constant="20" id="Z00-00-125"/>
+                            <constraint firstItem="Z00-00-04a" firstAttribute="top" secondItem="Z00-00-048" secondAttribute="bottom" constant="39" id="Z00-00-126"/>
+                            <constraint firstItem="Z00-00-04a" firstAttribute="leading" secondItem="Z00-00-041" secondAttribute="leading" id="Z00-00-127"/>
+                            <constraint firstItem="Z00-00-04a" firstAttribute="trailing" secondItem="Z00-00-041" secondAttribute="trailing" id="Z00-00-128"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="categoryButton" destination="Z00-00-044" id="Z00-00-12b"/>
+                        <outlet property="categoryLabel" destination="Z00-00-043" id="Z00-00-901"/>
+                        <outlet property="codeField" destination="Z00-00-041" id="Z00-00-129"/>
+                        <outlet property="descField" destination="Z00-00-047" id="Z00-00-12e"/>
+                        <outlet property="nameField" destination="Z00-00-042" id="Z00-00-12a"/>
+                        <outlet property="priceField" destination="Z00-00-045" id="Z00-00-12c"/>
+                        <outlet property="saveButton" destination="Z00-00-04a" id="Z00-00-130"/>
+                        <outlet property="statusSwitch" destination="Z00-00-049" id="Z00-00-12f"/>
+                        <outlet property="stockField" destination="Z00-00-046" id="Z00-00-12d"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-03f" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="600" y="1100"/>
+        </scene>
+        <!--Lista Clientes View Controller-->
+        <scene sceneID="Z00-00-04f">
+            <objects>
+                <viewController storyboardIdentifier="ListaClientesViewController" id="Z00-00-04b" customClass="ListaClientesViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-04c">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Buscar cliente por DNI o nombre..." textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-050">
+                                <rect key="frame" x="16" y="71" width="361" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="Z00-00-131"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-051">
+                                <rect key="frame" x="16" y="125" width="361" height="35"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="34" id="Z00-00-132"/>
+                                </constraints>
+                                <segments>
+                                    <segment title="Todos"/>
+                                    <segment title="Activo"/>
+                                    <segment title="Pendiente"/>
+                                    <segment title="Inactivo"/>
+                                </segments>
+                            </segmentedControl>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-052">
+                                <rect key="frame" x="0.0" y="171" width="393" height="612"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-04d"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-050" firstAttribute="top" secondItem="Z00-00-04d" secondAttribute="top" constant="12" id="Z00-00-133"/>
+                            <constraint firstItem="Z00-00-04d" firstAttribute="trailing" secondItem="Z00-00-050" secondAttribute="trailing" constant="16" id="Z00-00-134"/>
+                            <constraint firstItem="Z00-00-050" firstAttribute="leading" secondItem="Z00-00-04d" secondAttribute="leading" constant="16" id="Z00-00-135"/>
+                            <constraint firstItem="Z00-00-051" firstAttribute="top" secondItem="Z00-00-050" secondAttribute="bottom" constant="10" id="Z00-00-136"/>
+                            <constraint firstItem="Z00-00-051" firstAttribute="leading" secondItem="Z00-00-050" secondAttribute="leading" id="Z00-00-137"/>
+                            <constraint firstItem="Z00-00-051" firstAttribute="trailing" secondItem="Z00-00-050" secondAttribute="trailing" id="Z00-00-138"/>
+                            <constraint firstItem="Z00-00-052" firstAttribute="top" secondItem="Z00-00-051" secondAttribute="bottom" constant="12" id="Z00-00-139"/>
+                            <constraint firstItem="Z00-00-052" firstAttribute="leading" secondItem="Z00-00-04d" secondAttribute="leading" id="Z00-00-13a"/>
+                            <constraint firstItem="Z00-00-04d" firstAttribute="trailing" secondItem="Z00-00-052" secondAttribute="trailing" id="Z00-00-13b"/>
+                            <constraint firstItem="Z00-00-04d" firstAttribute="bottom" secondItem="Z00-00-052" secondAttribute="bottom" id="Z00-00-13c"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="searchField" destination="Z00-00-050" id="Z00-00-13d"/>
+                        <outlet property="statusSegmented" destination="Z00-00-051" id="Z00-00-13e"/>
+                        <outlet property="tableView" destination="Z00-00-052" id="Z00-00-13f"/>
+                        <segue destination="Z00-00-053" kind="show" identifier="ListaClientesToFormularioCliente" id="Z00-00-414"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-04e" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1381" y="1100"/>
+        </scene>
+        <!--Formulario Cliente View Controller-->
+        <scene sceneID="Z00-00-057">
+            <objects>
+                <viewController storyboardIdentifier="FormularioClienteViewController" id="Z00-00-053" customClass="FormularioClienteViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-054">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Nombres" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-058">
+                                <rect key="frame" x="18" y="79" width="357" height="46"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="46" id="Z00-00-140"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Apellidos" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-059">
+                                <rect key="frame" x="18" y="137" width="357" height="46"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="46" id="Z00-00-141"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="DNI (8 dígitos)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-05a">
+                                <rect key="frame" x="18" y="195" width="357" height="46"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="46" id="Z00-00-142"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Teléfono" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-05b">
+                                <rect key="frame" x="18" y="253" width="357" height="46"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="46" id="Z00-00-143"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Correo Electrónico" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-05c">
+                                <rect key="frame" x="18" y="311" width="357" height="46"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="46" id="Z00-00-144"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Dirección" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-05d">
+                                <rect key="frame" x="18" y="369" width="357" height="46"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="46" id="Z00-00-145"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Estado del Cliente" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-05e">
+                                <rect key="frame" x="20" y="433" width="353" height="17"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-05f">
+                                <rect key="frame" x="18" y="458" width="357" height="37"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="36" id="Z00-00-146"/>
+                                </constraints>
+                                <segments>
+                                    <segment title="Activo"/>
+                                    <segment title="Pendiente"/>
+                                    <segment title="Inactivo"/>
+                                </segments>
+                            </segmentedControl>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-060">
+                                <rect key="frame" x="18" y="526" width="357" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="Z00-00-147"/>
+                                </constraints>
+                                <state key="normal" title="Guardar Cliente"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Guardar Cliente"/>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-055"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-058" firstAttribute="top" secondItem="Z00-00-055" secondAttribute="top" constant="20" id="Z00-00-148"/>
+                            <constraint firstItem="Z00-00-055" firstAttribute="trailing" secondItem="Z00-00-058" secondAttribute="trailing" constant="18" id="Z00-00-149"/>
+                            <constraint firstItem="Z00-00-058" firstAttribute="leading" secondItem="Z00-00-055" secondAttribute="leading" constant="18" id="Z00-00-14a"/>
+                            <constraint firstItem="Z00-00-059" firstAttribute="top" secondItem="Z00-00-058" secondAttribute="bottom" constant="12" id="Z00-00-14b"/>
+                            <constraint firstItem="Z00-00-059" firstAttribute="leading" secondItem="Z00-00-058" secondAttribute="leading" id="Z00-00-14c"/>
+                            <constraint firstItem="Z00-00-059" firstAttribute="trailing" secondItem="Z00-00-058" secondAttribute="trailing" id="Z00-00-14d"/>
+                            <constraint firstItem="Z00-00-05a" firstAttribute="top" secondItem="Z00-00-059" secondAttribute="bottom" constant="12" id="Z00-00-14e"/>
+                            <constraint firstItem="Z00-00-05a" firstAttribute="leading" secondItem="Z00-00-058" secondAttribute="leading" id="Z00-00-14f"/>
+                            <constraint firstItem="Z00-00-05a" firstAttribute="trailing" secondItem="Z00-00-058" secondAttribute="trailing" id="Z00-00-150"/>
+                            <constraint firstItem="Z00-00-05b" firstAttribute="top" secondItem="Z00-00-05a" secondAttribute="bottom" constant="12" id="Z00-00-151"/>
+                            <constraint firstItem="Z00-00-05b" firstAttribute="leading" secondItem="Z00-00-058" secondAttribute="leading" id="Z00-00-152"/>
+                            <constraint firstItem="Z00-00-05b" firstAttribute="trailing" secondItem="Z00-00-058" secondAttribute="trailing" id="Z00-00-153"/>
+                            <constraint firstItem="Z00-00-05c" firstAttribute="top" secondItem="Z00-00-05b" secondAttribute="bottom" constant="12" id="Z00-00-154"/>
+                            <constraint firstItem="Z00-00-05c" firstAttribute="leading" secondItem="Z00-00-058" secondAttribute="leading" id="Z00-00-155"/>
+                            <constraint firstItem="Z00-00-05c" firstAttribute="trailing" secondItem="Z00-00-058" secondAttribute="trailing" id="Z00-00-156"/>
+                            <constraint firstItem="Z00-00-05d" firstAttribute="top" secondItem="Z00-00-05c" secondAttribute="bottom" constant="12" id="Z00-00-157"/>
+                            <constraint firstItem="Z00-00-05d" firstAttribute="leading" secondItem="Z00-00-058" secondAttribute="leading" id="Z00-00-158"/>
+                            <constraint firstItem="Z00-00-05d" firstAttribute="trailing" secondItem="Z00-00-058" secondAttribute="trailing" id="Z00-00-159"/>
+                            <constraint firstItem="Z00-00-05e" firstAttribute="top" secondItem="Z00-00-05d" secondAttribute="bottom" constant="18" id="Z00-00-15a"/>
+                            <constraint firstItem="Z00-00-05e" firstAttribute="leading" secondItem="Z00-00-055" secondAttribute="leading" constant="20" id="Z00-00-15b"/>
+                            <constraint firstItem="Z00-00-055" firstAttribute="trailing" secondItem="Z00-00-05e" secondAttribute="trailing" constant="20" id="Z00-00-15c"/>
+                            <constraint firstItem="Z00-00-05f" firstAttribute="top" secondItem="Z00-00-05e" secondAttribute="bottom" constant="8" id="Z00-00-15d"/>
+                            <constraint firstItem="Z00-00-05f" firstAttribute="leading" secondItem="Z00-00-058" secondAttribute="leading" id="Z00-00-15e"/>
+                            <constraint firstItem="Z00-00-05f" firstAttribute="trailing" secondItem="Z00-00-058" secondAttribute="trailing" id="Z00-00-15f"/>
+                            <constraint firstItem="Z00-00-060" firstAttribute="top" secondItem="Z00-00-05f" secondAttribute="bottom" constant="32" id="Z00-00-160"/>
+                            <constraint firstItem="Z00-00-060" firstAttribute="leading" secondItem="Z00-00-058" secondAttribute="leading" id="Z00-00-161"/>
+                            <constraint firstItem="Z00-00-060" firstAttribute="trailing" secondItem="Z00-00-058" secondAttribute="trailing" id="Z00-00-162"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="addressField" destination="Z00-00-05d" id="Z00-00-168"/>
+                        <outlet property="dniField" destination="Z00-00-05a" id="Z00-00-165"/>
+                        <outlet property="emailField" destination="Z00-00-05c" id="Z00-00-167"/>
+                        <outlet property="lastNamesField" destination="Z00-00-059" id="Z00-00-164"/>
+                        <outlet property="namesField" destination="Z00-00-058" id="Z00-00-163"/>
+                        <outlet property="phoneField" destination="Z00-00-05b" id="Z00-00-166"/>
+                        <outlet property="saveButton" destination="Z00-00-060" id="Z00-00-16a"/>
+                        <outlet property="statusSegmented" destination="Z00-00-05f" id="Z00-00-169"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-056" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2176" y="1100"/>
+        </scene>
+        <!--Busquedas View Controller-->
+        <scene sceneID="Z00-00-065">
+            <objects>
+                <viewController storyboardIdentifier="BusquedasViewController" id="Z00-00-061" customClass="BusquedasViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-062">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Buscar productos, clientes o DNI..." textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-066">
+                                <rect key="frame" x="16" y="71" width="361" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="Z00-00-16b"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-067">
+                                <rect key="frame" x="0.0" y="127" width="393" height="656"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-063"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-066" firstAttribute="top" secondItem="Z00-00-063" secondAttribute="top" constant="12" id="Z00-00-16c"/>
+                            <constraint firstItem="Z00-00-063" firstAttribute="trailing" secondItem="Z00-00-066" secondAttribute="trailing" constant="16" id="Z00-00-16d"/>
+                            <constraint firstItem="Z00-00-066" firstAttribute="leading" secondItem="Z00-00-063" secondAttribute="leading" constant="16" id="Z00-00-16e"/>
+                            <constraint firstItem="Z00-00-067" firstAttribute="top" secondItem="Z00-00-066" secondAttribute="bottom" constant="12" id="Z00-00-16f"/>
+                            <constraint firstItem="Z00-00-067" firstAttribute="leading" secondItem="Z00-00-063" secondAttribute="leading" id="Z00-00-170"/>
+                            <constraint firstItem="Z00-00-063" firstAttribute="trailing" secondItem="Z00-00-067" secondAttribute="trailing" id="Z00-00-171"/>
+                            <constraint firstItem="Z00-00-063" firstAttribute="bottom" secondItem="Z00-00-067" secondAttribute="bottom" id="Z00-00-172"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="searchField" destination="Z00-00-066" id="Z00-00-173"/>
+                        <outlet property="tableView" destination="Z00-00-067" id="Z00-00-174"/>
+                        <segue destination="Z00-00-302" kind="show" identifier="BusquedasToDetalleProducto" id="Z00-00-415"/>
+                        <segue destination="Z00-00-053" kind="show" identifier="BusquedasToFormularioCliente" id="Z00-00-416"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-064" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1924" y="100"/>
+        </scene>
+        <!--Detalle Producto View Controller-->
+        <scene sceneID="Z00-00-301">
+            <objects>
+                <viewController storyboardIdentifier="DetalleProductoViewController" id="Z00-00-302" customClass="DetalleProductoViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-303">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="shippingbox" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-306">
+                                <rect key="frame" x="96.666666666666686" y="139.33333333333334" width="200" height="200.00000000000003"/>
+                                <color key="tintColor" systemColor="systemBlueColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="200" id="Z00-00-307"/>
+                                    <constraint firstAttribute="height" constant="200" id="Z00-00-308"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Detalle de Producto" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-309">
+                                <rect key="frame" x="20" y="359" width="353" height="34"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="28"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Visualización en vivo de stock, detalles y precio" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-30a">
+                                <rect key="frame" x="20" y="403" width="353" height="43"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                                <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-304"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-306" firstAttribute="top" secondItem="Z00-00-304" secondAttribute="top" constant="80" id="Z00-00-30b"/>
+                            <constraint firstItem="Z00-00-306" firstAttribute="centerX" secondItem="Z00-00-303" secondAttribute="centerX" id="Z00-00-30c"/>
+                            <constraint firstItem="Z00-00-309" firstAttribute="top" secondItem="Z00-00-306" secondAttribute="bottom" constant="20" id="Z00-00-30d"/>
+                            <constraint firstItem="Z00-00-309" firstAttribute="leading" secondItem="Z00-00-304" secondAttribute="leading" constant="20" id="Z00-00-30e"/>
+                            <constraint firstItem="Z00-00-304" firstAttribute="trailing" secondItem="Z00-00-309" secondAttribute="trailing" constant="20" id="Z00-00-30f"/>
+                            <constraint firstItem="Z00-00-30a" firstAttribute="top" secondItem="Z00-00-309" secondAttribute="bottom" constant="10" id="Z00-00-30g"/>
+                            <constraint firstItem="Z00-00-30a" firstAttribute="leading" secondItem="Z00-00-309" secondAttribute="leading" id="Z00-00-30h"/>
+                            <constraint firstItem="Z00-00-30a" firstAttribute="trailing" secondItem="Z00-00-309" secondAttribute="trailing" id="Z00-00-30i"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-305" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-100" y="2100"/>
+        </scene>
+        <!--Registro Venta View Controller-->
+        <scene sceneID="Z00-00-311">
+            <objects>
+                <viewController storyboardIdentifier="RegistroVentaViewController" id="Z00-00-312" customClass="RegistroVentaViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-313">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="cart.badge.plus" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-316">
+                                <rect key="frame" x="96.666666666666671" y="138" width="202.33333333333331" height="200.66666666666669"/>
+                                <color key="tintColor" systemColor="systemGreenColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="200" id="Z00-00-317"/>
+                                    <constraint firstAttribute="height" constant="200" id="Z00-00-318"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Registrar Venta" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-319">
+                                <rect key="frame" x="20" y="359" width="353" height="34"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="28"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Formulario interactivo de venta con cálculo de IGV y control de stock" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-31a">
+                                <rect key="frame" x="20" y="403" width="353" height="43"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                                <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-314"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-316" firstAttribute="top" secondItem="Z00-00-314" secondAttribute="top" constant="80" id="Z00-00-31b"/>
+                            <constraint firstItem="Z00-00-316" firstAttribute="centerX" secondItem="Z00-00-313" secondAttribute="centerX" id="Z00-00-31c"/>
+                            <constraint firstItem="Z00-00-319" firstAttribute="top" secondItem="Z00-00-316" secondAttribute="bottom" constant="20" id="Z00-00-31d"/>
+                            <constraint firstItem="Z00-00-319" firstAttribute="leading" secondItem="Z00-00-314" secondAttribute="leading" constant="20" id="Z00-00-31e"/>
+                            <constraint firstItem="Z00-00-314" firstAttribute="trailing" secondItem="Z00-00-319" secondAttribute="trailing" constant="20" id="Z00-00-31f"/>
+                            <constraint firstItem="Z00-00-31a" firstAttribute="top" secondItem="Z00-00-319" secondAttribute="bottom" constant="10" id="Z00-00-31g"/>
+                            <constraint firstItem="Z00-00-31a" firstAttribute="leading" secondItem="Z00-00-319" secondAttribute="leading" id="Z00-00-31h"/>
+                            <constraint firstItem="Z00-00-31a" firstAttribute="trailing" secondItem="Z00-00-319" secondAttribute="trailing" id="Z00-00-31i"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-315" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="600" y="2100"/>
+        </scene>
+        <!--Lista Ventas View Controller-->
+        <scene sceneID="Z00-00-321">
+            <objects>
+                <viewController storyboardIdentifier="ListaVentasViewController" id="Z00-00-322" customClass="ListaVentasViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-323">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="list.bullet.rectangle" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-326">
+                                <rect key="frame" x="96.666666666666686" y="140.66666666666666" width="200" height="196.99999999999997"/>
+                                <color key="tintColor" systemColor="systemOrangeColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="200" id="Z00-00-327"/>
+                                    <constraint firstAttribute="height" constant="200" id="Z00-00-328"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Listado de Ventas" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-329">
+                                <rect key="frame" x="20" y="359" width="353" height="34"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="28"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Historial completo de transacciones con filtros y cálculo de ingresos" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-32a">
+                                <rect key="frame" x="20" y="403" width="353" height="43"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                                <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-324"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-326" firstAttribute="top" secondItem="Z00-00-324" secondAttribute="top" constant="80" id="Z00-00-32b"/>
+                            <constraint firstItem="Z00-00-326" firstAttribute="centerX" secondItem="Z00-00-323" secondAttribute="centerX" id="Z00-00-32c"/>
+                            <constraint firstItem="Z00-00-329" firstAttribute="top" secondItem="Z00-00-326" secondAttribute="bottom" constant="20" id="Z00-00-32d"/>
+                            <constraint firstItem="Z00-00-329" firstAttribute="leading" secondItem="Z00-00-324" secondAttribute="leading" constant="20" id="Z00-00-32e"/>
+                            <constraint firstItem="Z00-00-324" firstAttribute="trailing" secondItem="Z00-00-329" secondAttribute="trailing" constant="20" id="Z00-00-32f"/>
+                            <constraint firstItem="Z00-00-32a" firstAttribute="top" secondItem="Z00-00-329" secondAttribute="bottom" constant="10" id="Z00-00-32g"/>
+                            <constraint firstItem="Z00-00-32a" firstAttribute="leading" secondItem="Z00-00-329" secondAttribute="leading" id="Z00-00-32h"/>
+                            <constraint firstItem="Z00-00-32a" firstAttribute="trailing" secondItem="Z00-00-329" secondAttribute="trailing" id="Z00-00-32i"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-325" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1300" y="2100"/>
+        </scene>
+        <!--Mapa View Controller-->
+        <scene sceneID="Z00-00-331">
+            <objects>
+                <viewController storyboardIdentifier="MapaViewController" id="Z00-00-332" customClass="MapaViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-333">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="map" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-336">
+                                <rect key="frame" x="96.666666666666686" y="140" width="200" height="198.33333333333331"/>
+                                <color key="tintColor" systemColor="systemTealColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="200" id="Z00-00-337"/>
+                                    <constraint firstAttribute="height" constant="200" id="Z00-00-338"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Geolocalización" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-339">
+                                <rect key="frame" x="20" y="359" width="353" height="34"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="28"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Mapa interactivo para el registro y visualización de ubicaciones GPS" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-33a">
+                                <rect key="frame" x="20" y="403" width="353" height="43"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                                <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-334"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-336" firstAttribute="top" secondItem="Z00-00-334" secondAttribute="top" constant="80" id="Z00-00-33b"/>
+                            <constraint firstItem="Z00-00-336" firstAttribute="centerX" secondItem="Z00-00-333" secondAttribute="centerX" id="Z00-00-33c"/>
+                            <constraint firstItem="Z00-00-339" firstAttribute="top" secondItem="Z00-00-336" secondAttribute="bottom" constant="20" id="Z00-00-33d"/>
+                            <constraint firstItem="Z00-00-339" firstAttribute="leading" secondItem="Z00-00-334" secondAttribute="leading" constant="20" id="Z00-00-33e"/>
+                            <constraint firstItem="Z00-00-334" firstAttribute="trailing" secondItem="Z00-00-339" secondAttribute="trailing" constant="20" id="Z00-00-33f"/>
+                            <constraint firstItem="Z00-00-33a" firstAttribute="top" secondItem="Z00-00-339" secondAttribute="bottom" constant="10" id="Z00-00-33g"/>
+                            <constraint firstItem="Z00-00-33a" firstAttribute="leading" secondItem="Z00-00-339" secondAttribute="leading" id="Z00-00-33h"/>
+                            <constraint firstItem="Z00-00-33a" firstAttribute="trailing" secondItem="Z00-00-339" secondAttribute="trailing" id="Z00-00-33i"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-335" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2000" y="2100"/>
+        </scene>
+        <!--Reportes View Controller-->
+        <scene sceneID="Z00-00-341">
+            <objects>
+                <viewController storyboardIdentifier="ReportesViewController" id="Z00-00-342" customClass="ReportesViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-343">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="chart.pie" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-346">
+                                <rect key="frame" x="96.666666666666686" y="139.66666666666669" width="200" height="198.66666666666669"/>
+                                <color key="tintColor" systemColor="systemPurpleColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="200" id="Z00-00-347"/>
+                                    <constraint firstAttribute="height" constant="200" id="Z00-00-348"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Reportes y Métricas" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-349">
+                                <rect key="frame" x="20" y="359" width="353" height="34"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="28"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Análisis avanzado de ventas, ingresos, clientes y control de inventario" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-34a">
+                                <rect key="frame" x="20" y="403" width="353" height="43"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                                <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-344"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-346" firstAttribute="top" secondItem="Z00-00-344" secondAttribute="top" constant="80" id="Z00-00-34b"/>
+                            <constraint firstItem="Z00-00-346" firstAttribute="centerX" secondItem="Z00-00-343" secondAttribute="centerX" id="Z00-00-34c"/>
+                            <constraint firstItem="Z00-00-349" firstAttribute="top" secondItem="Z00-00-346" secondAttribute="bottom" constant="20" id="Z00-00-34d"/>
+                            <constraint firstItem="Z00-00-349" firstAttribute="leading" secondItem="Z00-00-344" secondAttribute="leading" constant="20" id="Z00-00-34e"/>
+                            <constraint firstItem="Z00-00-344" firstAttribute="trailing" secondItem="Z00-00-349" secondAttribute="trailing" constant="20" id="Z00-00-34f"/>
+                            <constraint firstItem="Z00-00-34a" firstAttribute="top" secondItem="Z00-00-349" secondAttribute="bottom" constant="10" id="Z00-00-34g"/>
+                            <constraint firstItem="Z00-00-34a" firstAttribute="leading" secondItem="Z00-00-349" secondAttribute="leading" id="Z00-00-34h"/>
+                            <constraint firstItem="Z00-00-34a" firstAttribute="trailing" secondItem="Z00-00-349" secondAttribute="trailing" id="Z00-00-34i"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-345" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="300" y="3100"/>
+        </scene>
+        <!--Configuracion View Controller-->
+        <scene sceneID="Z00-00-351">
+            <objects>
+                <viewController storyboardIdentifier="ConfiguracionViewController" id="Z00-00-352" customClass="ConfiguracionViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-353">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="gearshape" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-356">
+                                <rect key="frame" x="96.666666666666686" y="139.33333333333337" width="200" height="199.66666666666663"/>
+                                <color key="tintColor" systemColor="systemGrayColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="200" id="Z00-00-357"/>
+                                    <constraint firstAttribute="height" constant="200" id="Z00-00-358"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Configuración" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-359">
+                                <rect key="frame" x="20" y="359" width="353" height="34"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="28"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Preferencias de la aplicación, notificaciones y selección de tema visual" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-35a">
+                                <rect key="frame" x="20" y="403" width="353" height="43"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                                <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-354"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-356" firstAttribute="top" secondItem="Z00-00-354" secondAttribute="top" constant="80" id="Z00-00-35b"/>
+                            <constraint firstItem="Z00-00-356" firstAttribute="centerX" secondItem="Z00-00-353" secondAttribute="centerX" id="Z00-00-35c"/>
+                            <constraint firstItem="Z00-00-359" firstAttribute="top" secondItem="Z00-00-356" secondAttribute="bottom" constant="20" id="Z00-00-35d"/>
+                            <constraint firstItem="Z00-00-359" firstAttribute="leading" secondItem="Z00-00-354" secondAttribute="leading" constant="20" id="Z00-00-35e"/>
+                            <constraint firstItem="Z00-00-354" firstAttribute="trailing" secondItem="Z00-00-359" secondAttribute="trailing" constant="20" id="Z00-00-35f"/>
+                            <constraint firstItem="Z00-00-35a" firstAttribute="top" secondItem="Z00-00-359" secondAttribute="bottom" constant="10" id="Z00-00-35g"/>
+                            <constraint firstItem="Z00-00-35a" firstAttribute="leading" secondItem="Z00-00-359" secondAttribute="leading" id="Z00-00-35h"/>
+                            <constraint firstItem="Z00-00-35a" firstAttribute="trailing" secondItem="Z00-00-359" secondAttribute="trailing" id="Z00-00-35i"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-355" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1000" y="3100"/>
+        </scene>
+        <!--Acerca De View Controller-->
+        <scene sceneID="Z00-00-361">
+            <objects>
+                <viewController storyboardIdentifier="AcercaDeViewController" id="Z00-00-362" customClass="AcercaDeViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-363">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="info.circle" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-366">
+                                <rect key="frame" x="96.666666666666686" y="139.66666666666669" width="200" height="198.66666666666669"/>
+                                <color key="tintColor" systemColor="systemBlueColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="200" id="Z00-00-367"/>
+                                    <constraint firstAttribute="height" constant="200" id="Z00-00-368"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Acerca de" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-369">
+                                <rect key="frame" x="20" y="359" width="353" height="34"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="28"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Información corporativa de TecStore Manager y términos de servicio" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-36a">
+                                <rect key="frame" x="20" y="403" width="353" height="43"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                                <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-364"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-366" firstAttribute="top" secondItem="Z00-00-364" secondAttribute="top" constant="80" id="Z00-00-36b"/>
+                            <constraint firstItem="Z00-00-366" firstAttribute="centerX" secondItem="Z00-00-363" secondAttribute="centerX" id="Z00-00-36c"/>
+                            <constraint firstItem="Z00-00-369" firstAttribute="top" secondItem="Z00-00-366" secondAttribute="bottom" constant="20" id="Z00-00-36d"/>
+                            <constraint firstItem="Z00-00-369" firstAttribute="leading" secondItem="Z00-00-364" secondAttribute="leading" constant="20" id="Z00-00-36e"/>
+                            <constraint firstItem="Z00-00-364" firstAttribute="trailing" secondItem="Z00-00-369" secondAttribute="trailing" constant="20" id="Z00-00-36f"/>
+                            <constraint firstItem="Z00-00-36a" firstAttribute="top" secondItem="Z00-00-369" secondAttribute="bottom" constant="10" id="Z00-00-36g"/>
+                            <constraint firstItem="Z00-00-36a" firstAttribute="leading" secondItem="Z00-00-369" secondAttribute="leading" id="Z00-00-36h"/>
+                            <constraint firstItem="Z00-00-36a" firstAttribute="trailing" secondItem="Z00-00-369" secondAttribute="trailing" id="Z00-00-36i"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-365" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1700" y="3100"/>
+        </scene>
+        <!--Lista Compras View Controller-->
+        <scene sceneID="Z00-00-501">
+            <objects>
+                <viewController storyboardIdentifier="ListaComprasViewController" id="Z00-00-502" customClass="ListaComprasViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-503">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="Z00-00-504">
+                                <rect key="frame" x="0.0" y="218" width="393" height="634"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-505"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Z00-00-504" firstAttribute="top" secondItem="Z00-00-505" secondAttribute="top" constant="100" id="Z00-00-506"/>
+                            <constraint firstItem="Z00-00-504" firstAttribute="leading" secondItem="Z00-00-505" secondAttribute="leading" id="Z00-00-507"/>
+                            <constraint firstItem="Z00-00-505" firstAttribute="trailing" secondItem="Z00-00-504" secondAttribute="trailing" id="Z00-00-508"/>
+                            <constraint firstAttribute="bottom" secondItem="Z00-00-504" secondAttribute="bottom" id="Z00-00-509"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="tableView" destination="Z00-00-504" id="Z00-00-510"/>
+                        <segue destination="Z00-00-602" kind="presentation" identifier="ListaComprasToFormularioCompra" id="Z00-00-420"/>
+                        <segue destination="Z00-00-702" kind="show" identifier="ListaComprasToDetalleCompra" id="Z00-00-421"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-511" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2908" y="1100"/>
+        </scene>
+        <!--Formulario Compra View Controller-->
+        <scene sceneID="Z00-00-601">
+            <objects>
+                <viewController storyboardIdentifier="FormularioCompraViewController" id="Z00-00-602" customClass="FormularioCompraViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-603">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-605"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-611" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2752" y="2100"/>
+        </scene>
+        <!--Detalle Compra View Controller-->
+        <scene sceneID="Z00-00-701">
+            <objects>
+                <viewController storyboardIdentifier="DetalleCompraViewController" id="Z00-00-702" customClass="DetalleCompraViewController" customModule="TecStore" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z00-00-703">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="Z00-00-705"/>
+                        <color key="backgroundColor" red="0.078431372550000003" green="0.078431372550000003" blue="0.098039215690000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Z00-00-711" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2660" y="3100"/>
+        </scene>
+    </scenes>
+    <inferredMetricsTieBreakers>
+        <segue reference="Z00-00-415"/>
+        <segue reference="Z00-00-414"/>
+        <segue reference="Z00-00-417"/>
+    </inferredMetricsTieBreakers>
+    <resources>
+        <image name="cart.badge.plus" catalog="system" width="128" height="106"/>
+        <image name="chart.pie" catalog="system" width="128" height="123"/>
+        <image name="cpu.fill" catalog="system" width="128" height="115"/>
+        <image name="gearshape" catalog="system" width="128" height="123"/>
+        <image name="info.circle" catalog="system" width="128" height="123"/>
+        <image name="list.bullet.rectangle" catalog="system" width="128" height="93"/>
+        <image name="map" catalog="system" width="128" height="112"/>
+        <image name="shippingbox" catalog="system" width="128" height="123"/>
+        <systemColor name="systemBlueColor">
+            <color red="0.0" green="0.53333333329999999" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGrayColor">
+            <color red="0.5568627451" green="0.5568627451" blue="0.57647058819999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156859999999" green="0.78039215689999997" blue="0.34901960780000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemOrangeColor">
+            <color red="1" green="0.55294117649999996" blue="0.15686274510000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemPurpleColor">
+            <color red="0.79607843140000001" green="0.18823529410000001" blue="0.87843137250000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemTealColor">
+            <color red="0.0" green="0.76470588240000004" blue="0.81568627449999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
